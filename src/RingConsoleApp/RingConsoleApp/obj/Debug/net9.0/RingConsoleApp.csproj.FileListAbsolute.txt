@@ -1,0 +1,14 @@
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/bin/Debug/net9.0/RingConsoleApp
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/bin/Debug/net9.0/RingConsoleApp.deps.json
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/bin/Debug/net9.0/RingConsoleApp.runtimeconfig.json
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/bin/Debug/net9.0/RingConsoleApp.dll
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/bin/Debug/net9.0/RingConsoleApp.pdb
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/obj/Debug/net9.0/RingConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/obj/Debug/net9.0/RingConsoleApp.AssemblyInfoInputs.cache
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/obj/Debug/net9.0/RingConsoleApp.AssemblyInfo.cs
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/obj/Debug/net9.0/RingConsoleApp.csproj.CoreCompileInputs.cache
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/obj/Debug/net9.0/RingConsoleApp.dll
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/obj/Debug/net9.0/refint/RingConsoleApp.dll
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/obj/Debug/net9.0/RingConsoleApp.pdb
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/obj/Debug/net9.0/RingConsoleApp.genruntimeconfig.cache
+/Users/anastasiyakosheleva/RingSolution/src/RingConsoleApp/RingConsoleApp/obj/Debug/net9.0/ref/RingConsoleApp.dll
