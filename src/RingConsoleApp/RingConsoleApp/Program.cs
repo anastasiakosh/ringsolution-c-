@@ -13,7 +13,7 @@ namespace RingConsoleApp
             ring << "B";
             ring << "C";
 
-            Console.WriteLine("🔵 Початкове кільце:");
+            Console.WriteLine("Початкове кільце:");
             Console.WriteLine(ring);
 
             Console.WriteLine($"\nПоточний елемент: {ring.Current}");
