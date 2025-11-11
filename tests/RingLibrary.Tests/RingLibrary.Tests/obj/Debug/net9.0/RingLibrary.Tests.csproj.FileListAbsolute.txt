@@ -99,3 +99,4 @@
 /Users/anastasiyakosheleva/RingSolution/tests/RingLibrary.Tests/RingLibrary.Tests/obj/Debug/net9.0/RingLibrary.Tests.pdb
 /Users/anastasiyakosheleva/RingSolution/tests/RingLibrary.Tests/RingLibrary.Tests/obj/Debug/net9.0/RingLibrary.Tests.genruntimeconfig.cache
 /Users/anastasiyakosheleva/RingSolution/tests/RingLibrary.Tests/RingLibrary.Tests/obj/Debug/net9.0/ref/RingLibrary.Tests.dll
+/Users/anastasiyakosheleva/RingSolution/tests/RingLibrary.Tests/RingLibrary.Tests/obj/Debug/net9.0/RingLibrary.Tests.sourcelink.json

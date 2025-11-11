@@ -9,3 +9,4 @@
 /Users/anastasiyakosheleva/RingSolution/src/RingLibrary/RingLibrary/obj/Debug/net9.0/refint/RingLibrary.dll
 /Users/anastasiyakosheleva/RingSolution/src/RingLibrary/RingLibrary/obj/Debug/net9.0/RingLibrary.pdb
 /Users/anastasiyakosheleva/RingSolution/src/RingLibrary/RingLibrary/obj/Debug/net9.0/ref/RingLibrary.dll
+/Users/anastasiyakosheleva/RingSolution/src/RingLibrary/RingLibrary/obj/Debug/net9.0/RingLibrary.sourcelink.json

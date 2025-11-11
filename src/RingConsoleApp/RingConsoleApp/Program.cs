@@ -7,35 +7,39 @@ namespace RingConsoleApp
     {
         static void Main()
         {
-            // Створюємо не-generic кільце
             Ring ring = new Ring();
 
-            // Додавання елементів через оператор <<
             ring << "A";
             ring << "B";
             ring << "C";
 
-            Console.WriteLine("Початкове кільце:");
+            Console.WriteLine("🔵 Початкове кільце:");
             Console.WriteLine(ring);
 
-            // Переміщення вперед
+            Console.WriteLine($"\nПоточний елемент: {ring.Current}");
+            Console.WriteLine($"Перший: {ring.First}");
+            Console.WriteLine($"Останній: {ring.Last}");
+            Console.WriteLine($"Кількість: {ring.Count}");
+            Console.WriteLine($"Порожнє? {ring.IsEmpty}");
+
             ++ring;
-            Console.WriteLine("\nПісля ++:");
-            Console.WriteLine(ring.Read());
+            Console.WriteLine($"\nПісля ++: {ring.Read()}");
 
-            // Переміщення назад
             --ring;
-            Console.WriteLine("\nПісля --:");
-            Console.WriteLine(ring.Read());
+            Console.WriteLine($"Після --: {ring.Read()}");
 
-            // Видалення елемента
-            object removed = ring >> 0; // >> повертає видалений об’єкт
-            Console.WriteLine($"\nВидалено: {removed}");
-            Console.WriteLine($"Після видалення одного елемента, кількість: {ring.Count}");
+            object item0 = ring >> 0;
+            Console.WriteLine($"\nЕлемент за індексом 0: {item0}");
 
-            // Неявне приведення до int
-            int size = ring;
-            Console.WriteLine($"\nНеявне приведення до int: {size}");
+            ring.Remove("B");
+            Console.WriteLine("\nПісля видалення 'B':");
+            Console.WriteLine(ring);
+            Console.WriteLine($"Кількість: {ring.Count}");
+
+            ring.Clear();
+            Console.WriteLine("\nПісля очищення:");
+            Console.WriteLine(ring);
+            Console.WriteLine($"Порожнє? {ring.IsEmpty}");
         }
     }
 }

@@ -1,12 +1,11 @@
 namespace RingLibrary
 {
-    public interface IRing<T>
+    public interface IRing
     {
-        void Add(T item);
-        T Read();
-        T Remove();
-        void Next();
-        void Prev();
-        int Count { get; }
+        int Count { get; }          
+        object Current { get; }     
+        bool IsEmpty { get; }        
+        object First { get; }       
+        object Last { get; }        
     }
 }

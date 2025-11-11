@@ -2,7 +2,7 @@ using System;
 
 namespace RingLibrary
 {
-    public class Ring
+    public class Ring : IRing
     {
         private class Node
         {
@@ -20,6 +20,10 @@ namespace RingLibrary
 
         private Node current;
         public int Count { get; private set; }
+        public bool IsEmpty => Count == 0;
+        public object Current => current?.Data;
+        public object First => current?.Data;
+        public object Last => current?.Prev?.Data;
 
         public Ring()
         {
@@ -32,7 +36,7 @@ namespace RingLibrary
             var node = new Node(item);
             if (current == null)
             {
-                current = node; // первый элемент
+                current = node;
             }
             else
             {
@@ -59,7 +63,7 @@ namespace RingLibrary
             Node node = current;
             for (int i = 0; i < Count; i++)
             {
-                if (node.Data.Equals(item))
+                if (Equals(node.Data, item))
                 {
                     if (Count == 1)
                     {
@@ -80,10 +84,7 @@ namespace RingLibrary
             }
         }
 
-        public object Read()
-        {
-            return current?.Data;
-        }
+        public object Read() => current?.Data;
 
         public static Ring operator <<(Ring ring, object item)
         {
@@ -114,6 +115,26 @@ namespace RingLibrary
             if (ring.current != null)
                 ring.current = ring.current.Prev;
             return ring;
+        }
+
+        public override string ToString()
+        {
+            if (IsEmpty)
+                return "(empty ring)";
+
+            Node node = current;
+            string result = "";
+            for (int i = 0; i < Count; i++)
+            {
+                result += node.Data + (i < Count - 1 ? " -> " : "");
+                node = node.Next;
+            }
+            return result;
+        }
+
+        public static implicit operator int(Ring ring)
+        {
+            return ring.Count;
         }
     }
 }
